@@ -1,0 +1,6 @@
+{
+  "name": "ShowTime",
+  "description": "BookMyShow-style live movie ticket booking platform with real-time seat locking, interactive seat map, F&B combos, digital M-ticket with QR pass, camera-based gate scanner, and admin dashboard.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
