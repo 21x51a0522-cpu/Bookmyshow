@@ -292,7 +292,7 @@ export default function App() {
   ]);
 
   return (
-    <div className="min-h-screen w-full min-w-0 bg-slate-900 text-slate-100 flex flex-col selection:bg-rose-500 selection:text-white">
+    <div className="min-h-screen w-full max-w-full min-w-0 overflow-x-hidden bg-slate-900 text-slate-100 flex flex-col selection:bg-rose-500 selection:text-white">
       {/* 1. Confetti Burst on Success */}
       {showConfetti && <ConfettiCanvas />}
 
